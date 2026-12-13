@@ -35,6 +35,12 @@ const nextConfig: NextConfig = {
   /* config options here */
   reactCompiler: true,
 
+  images: {
+    // Bandbreite (12/2026): Standard waere bis 3840 px. Bots laden jede srcset-Breite einzeln, die Varianten
+    // 2048/3840 waren die groessten Dateien (bis 1.2 MB). Originale in public/images sind max. 2400 px.
+    deviceSizes: [640, 750, 828, 1080, 1200, 1920],
+  },
+
   async headers() {
     if (process.env.NODE_ENV !== "production") return [];
     return [

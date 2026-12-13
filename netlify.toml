@@ -1,0 +1,18 @@
+# Nur Weiterleitungen. Build-Einstellungen bleiben im Netlify-Dashboard.
+#
+# Bandbreite/SEO (12/2026): Die Netlify-Adressen lieferten eine vollstaendige Kopie der Seite aus
+# (doppelter Inhalt fuer Suchmaschinen, doppelte Bandbreite durch Bots). Sie leiten jetzt dauerhaft
+# auf schaltkraft.ch um. Deploy-Previews und Deploy-Permalinks (andere Hostnamen) sind nicht betroffen.
+# Der CMS-Zugang ist laut Benutzerhandbuch www.schaltkraft.ch/keystatic und damit ebenfalls nicht betroffen.
+
+[[redirects]]
+  from = "https://schaltkraft-admin.netlify.app/*"
+  to = "https://schaltkraft.ch/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://main--schaltkraft-admin.netlify.app/*"
+  to = "https://schaltkraft.ch/:splat"
+  status = 301
+  force = true

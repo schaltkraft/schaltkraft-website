@@ -21,9 +21,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         if (route === '') priority = 1.0;
         if (['/agb', '/impressum', '/datenschutz'].includes(route)) priority = 0.3;
 
+        // Kein lastModified: new Date() waere bei jedem Deploy "alles geaendert" und laedt Crawler zum Neu-Abruf ein
         return {
             url: `${baseUrl}${route}`,
-            lastModified: new Date(),
             changeFrequency: 'monthly' as const,
             priority,
         };
@@ -33,7 +33,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     const services = await getAllServices();
     const serviceRoutes = services.map((service: any) => ({
         url: `${baseUrl}/dienstleistungen/${service.slug}`,
-        lastModified: new Date(),
         changeFrequency: 'monthly' as const,
         priority: 0.9,
     }));

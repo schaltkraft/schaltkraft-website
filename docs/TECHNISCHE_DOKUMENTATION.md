@@ -69,8 +69,8 @@ Diese Dokumentation richtet sich an Entwickler und erklärt die gesamte Architek
 | `src/lib/markdoc.ts` | Markdoc Rendering-Konfiguration |
 | `src/lib/cms-server.ts` | Keystatic Reader API Wrapper |
 | `tailwind.config.ts` | Tailwind CSS Konfiguration |
-| `next.config.js` | Next.js Konfiguration |
-| `netlify.toml` | Netlify Build-Einstellungen (falls vorhanden) |
+| `next.config.ts` | Next.js Konfiguration (Sicherheits-Header, Bildbreiten max. 1920px) |
+| `netlify.toml` | Nur 301-Weiterleitung der Netlify-Adressen auf schaltkraft.ch (Build-Einstellungen im Dashboard) |
 
 ### Komponenten
 

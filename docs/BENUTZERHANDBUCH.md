@@ -119,9 +119,13 @@ Externe Links öffnen automatisch in einem neuen Tab.
    - **Ausrichtung:** Links, Zentriert, Rechts
 
 ### Empfohlene Bildformate
-- **Format:** JPG oder PNG
-- **Grösse:** Max. 2MB pro Bild
-- **Auflösung:** Min. 800px Breite
+- **Format:** JPG (Fotos) oder PNG (Logos, Grafiken mit Transparenz)
+- **Grösse:** Möglichst unter 500 KB pro Bild
+- **Auflösung:** Min. 800px Breite, max. 2400px an der längsten Seite
+
+Handy- und Kamerafotos haben oft 4–8 MB. Bitte vor dem Hochladen verkleinern, z. B. mit
+[squoosh.app](https://squoosh.app) (Breite 2400px, Qualität 80). Grosse Originale werden von
+Suchmaschinen und Bots immer wieder heruntergeladen und verbrauchen das Netlify-Kontingent.
 
 ---
 
@@ -135,6 +139,10 @@ Ihre Änderungen werden automatisch veröffentlicht:
 4. Die Website zeigt die neuen Inhalte
 
 **Tipp:** Warten Sie ca. 2 Minuten nach dem Speichern, bevor Sie die Live-Seite prüfen.
+
+**Wichtig:** Jedes Speichern veröffentlicht die ganze Website neu und verbraucht Netlify-Kontingent.
+Machen Sie zuerst alle Änderungen an einem Eintrag und speichern Sie dann **einmal**, statt nach
+jeder kleinen Korrektur zu speichern.
 
 ---
 
